@@ -1,1 +1,5 @@
-{}
+{
+    "DeviceDetectorCache": {
+        "PluginDescription": "Tăng tốc theo dõi bằng cách nhận diện nhiều thiết bị, hệ điều hành, bot và trình duyệt từ bộ nhớ đệm."
+    }
+}
