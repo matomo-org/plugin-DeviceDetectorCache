@@ -1,1 +1,5 @@
-{}
+{
+    "DeviceDetectorCache": {
+        "PluginDescription": "Kiirendab jälgimist, tuvastades vahemälu abil paljusid seadmeid, operatsioonisüsteeme, roboteid ja veebisirvijaid."
+    }
+}
