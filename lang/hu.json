@@ -1,1 +1,5 @@
-{}
+{
+    "DeviceDetectorCache": {
+        "PluginDescription": "Gyorsabbá teszi a követést azáltal, hogy számos eszközt, operációs rendszert, botot és böngészőt gyorsítótárból azonosít."
+    }
+}
