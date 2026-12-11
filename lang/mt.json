@@ -1,1 +1,5 @@
-{}
+{
+    "DeviceDetectorCache": {
+        "PluginDescription": "Jagħmel it-traċċar aktar mgħaġġel billi jidentifika ħafna apparati, sistemi operattivi, bots u brawżers minn cache."
+    }
+}
