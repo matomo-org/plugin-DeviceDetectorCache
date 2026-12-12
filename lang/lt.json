@@ -1,1 +1,5 @@
-{}
+{
+    "DeviceDetectorCache": {
+        "PluginDescription": "Paspartina sekimą, nes daugelį įrenginių, operacinių sistemų, robotų ir naršyklių atpažįsta iš podėlio."
+    }
+}
