@@ -226,13 +226,10 @@ class CachedEntryTest extends ConsoleCommandTestCase
     public function test_deleteLeastAccessedFiles_deletesOnlyOldest()
     {
         $filePath1 = CachedEntry::writeToCache('file');
-        sleep(1); // otherwise without sleep the sorting won't work properly
         $filePath2 = CachedEntry::writeToCache('bar');
-        sleep(1);
         $filePath3 = CachedEntry::writeToCache('baz');
-        sleep(1);
         $filePath4 = CachedEntry::writeToCache('foo');
-        sleep(1);
+        $this->setAccessTimes([$filePath1, $filePath2, $filePath3, $filePath4]);
 
         CachedEntry::deleteLeastAccessedFiles(2);
 
@@ -245,17 +242,10 @@ class CachedEntryTest extends ConsoleCommandTestCase
     public function test_deleteLeastAccessedFiles_deletesOnlyOldest2()
     {
         $filePath1 = CachedEntry::writeToCache('file');
-        sleep(1);
         $filePath2 = CachedEntry::writeToCache('bar');
-        sleep(1);
         $filePath3 = CachedEntry::writeToCache('baz');
-        sleep(1);
         $filePath4 = CachedEntry::writeToCache('foo');
-        sleep(1);
-
-        touch($filePath1);
-        sleep(1);
-        touch($filePath3);
+        $this->setAccessTimes([$filePath2, $filePath4, $filePath1, $filePath3]);
 
         CachedEntry::deleteLeastAccessedFiles(2);
 
@@ -263,5 +253,17 @@ class CachedEntryTest extends ConsoleCommandTestCase
         $this->assertFileNotExists($filePath4);
         $this->assertFileExists($filePath1);
         $this->assertFileExists($filePath3);
+    }
+
+    /**
+     * Gives the files distinct access times, oldest first, without relying on the wall clock.
+     */
+    private function setAccessTimes(array $filePaths): void
+    {
+        $time = time() - 100;
+        foreach ($filePaths as $filePath) {
+            touch($filePath, $time, $time);
+            $time++;
+        }
     }
 }
