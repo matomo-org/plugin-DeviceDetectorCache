@@ -1,1 +1,5 @@
-{}
+{
+    "DeviceDetectorCache": {
+        "PluginDescription": "Zrýchľuje sledovanie tým, že pri rozpoznávaní mnohých zariadení, operačných systémov, botov a prehliadačov využíva vyrovnávaciu pamäť."
+    }
+}

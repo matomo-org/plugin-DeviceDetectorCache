@@ -1,1 +1,5 @@
-{}
+{
+    "DeviceDetectorCache": {
+        "PluginDescription": "Hraðar rakningu með því að greina mörg tæki, stýrikerfi, vélmenni og vafra úr skyndiminni."
+    }
+}

@@ -1,1 +1,5 @@
-{}
+{
+    "DeviceDetectorCache": {
+        "PluginDescription": "Pohitri sledenje z zaznavanjem številnih naprav, operacijskih sistemov, robotov in brskalnikov s pomočjo predpomnilnika."
+    }
+}
